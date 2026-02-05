@@ -1,28 +1,28 @@
 print("this is new code")
-ballu = {
+num = {
     "name": ["dev", "thakur"],
     "age": 21,
     "city": "indore",
     "city": "mumbai",
     "city": "delhi"
 }
-print(ballu["name"])
-print(ballu["age"])                   
-print(ballu ["city"])        
-ballu["phone"] = "1234567890"
-print(ballu["phone"])
-ballu["age"] = 22
+print(num["name"])
+print(num["age"])                   
+print(num ["city"])        
+num["phone"] = "1234567890"
+print(num["phone"])
+num["age"] = 22
 
-print(ballu["age"]) 
-print(ballu)
-del ballu["city"]
-print(ballu)    
-for key in ballu:
-    print(key, ballu[key])
-for value in ballu.values():
+print(num["age"]) 
+print(num)
+del num["city"]
+print(num)    
+for key in num:
+    print(key, num[key])
+for value in num.values():
     print(value)    
-for key, value in ballu.items():
+for key, value in num.items():
     print(key, value)           
-print(ballu["name"][0])
-ballu.pop("age")
-print(ballu)
+print(num["name"][0])
+num.pop("age")
+print(num)
